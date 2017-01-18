@@ -12,6 +12,7 @@ Conceitos usados:
 - Google Material Design
 - Transação de objetos entre activities(Serialização)
 - Internacionalização do app
+- Dependências
 
 
 ![SplashScreen](https://uploaddeimagens.com.br/images/000/747/661/original/splash.jpeg?1476756105)          ![Login](https://uploaddeimagens.com.br/images/000/747/664/original/login.jpeg?1476756440)
