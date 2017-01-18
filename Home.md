@@ -10,8 +10,7 @@ Conceitos usados:
 - List
 - Adapter
 - Google Material Design
-- Serialização de objetos
-- Transação de objetos entre activities
+- Transação de objetos entre activities(Serialização)
 - Internacionalização do app
 
 
