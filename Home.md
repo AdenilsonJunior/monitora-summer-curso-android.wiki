@@ -12,7 +12,7 @@ Conceitos usados:
 - Google Material Design
 - Transação de objetos entre activities(Serialização)
 - Internacionalização do app
-- Dependências
+- Dependências - Biblioteca de manipulação de imagens
 - EditText error
 
 
