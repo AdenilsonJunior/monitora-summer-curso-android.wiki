@@ -2,11 +2,12 @@
 
 # Aplicativo a ser desenvolvido: Pokedex!
 
-Aplicativo simples a fim de contemplar diversas funcionalidades do desenvolvimento básico android. Iniciando com a apresentação de uma splashScreen, seguindo para uma simulação de autenticação de login e após isso a apresentação de uma lista de itens que quando selecionados, apresentam mais informações.   
-Conceitos usados:
-- Splash Screen
+Aplicativo simples a fim de contemplar diversas funcionalidades do desenvolvimento básico android. Iniciando com a apresentação de uma splashScreen, seguindo para uma simulação de autenticação de login e após isso a apresentação de uma lista de itens que quando selecionados, apresentam mais informações.      
+
+## Conceitos usados:
 - Activity
 - Intent
+- Splash Screen
 - List
 - Adapter
 - Google Material Design
